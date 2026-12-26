@@ -47,3 +47,10 @@ node magpie-plugin/apply-patch.mjs --plugin-path D:\magpie\plugins\node_modules\
 - Magpie 自动更新该插件时会覆盖 `index.mjs`，补丁会失效——重新跑一次 `apply-patch.mjs` 即可。
 - 原插件备份在 `index.mjs.bak-orig`（同目录）。
 - 日志在 Magpie 的 bun 子进程日志里（`[browser] ...` / `[captcha] init ok ...`）。
+
+## 发布方式
+
+本仓库已打上 GitHub `magpie-plugin` topic，Magpie 插件页会在几分钟到半小时内列出。
+仓库根目录的 `package.json` 不是 Magpie provider 插件（是签到脚本包），所以它只作为
+「带 `magpie-plugin` topic 的仓库」被索引；真正改 Magpie 行为的是上面的
+`apply-patch.mjs`（给官方 raccoon 插件打补丁）。
