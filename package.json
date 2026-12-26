@@ -1,0 +1,25 @@
+{
+  "name": "raccoon-checkin",
+  "version": "0.1.0",
+  "private": false,
+  "description": "商汤小浣熊（Raccoon）每日积分自动领取：多账号 + 阿里云滑块验证码 + 无头 Chrome + Android Auto.js 手机版 + Magpie 插件补丁",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "checkin": "node checkin.mjs",
+    "multi": "node multi-checkin.mjs",
+    "status": "node checkin.mjs --status",
+    "status:multi": "node multi-checkin.mjs --status",
+    "login": "node scripts/login.mjs",
+    "test": "node --test",
+    "multi:login": "node scripts/login-multi.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.55.0"
+  },
+  "license": "MIT"
+}
+
+
